@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/Finder.cs
+!/RootManager.cs
+!/Indexer.cs
+!/Thumbnails.cs
+!/README.md
+!/LICENSE
+!/build.cmd
